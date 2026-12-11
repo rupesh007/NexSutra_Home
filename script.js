@@ -6,17 +6,17 @@
   const tabs = [...document.querySelectorAll('.deployment-tab')];
   const detail = document.querySelector('#deployment-detail');
   const modes = {
-    camera: {
-      heading: 'Camera platform only',
-      copy: 'Run camera APIs, signaling, and media integration independently. No ACS, OLT, or BNG integration is required.'
+    'white-label': {
+      heading: 'White-label camera deployment',
+      copy: 'Introduce new ISP-branded smart cameras through the NexSutra IoT Platform.'
     },
-    network: {
-      heading: 'Network intelligence only',
-      copy: 'Integrate network data sources and read-only adapters without deploying the camera signaling or media stack.'
+    legacy: {
+      heading: 'Legacy camera integration',
+      copy: 'Connect compatible existing camera and recording systems through an edge gateway. Compatibility depends on the equipment.'
     },
-    combined: {
-      heading: 'Combined deployment',
-      copy: 'Bring both products together where an ISP wants connected-device services alongside network operations capabilities.'
+    mixed: {
+      heading: 'Mixed camera deployment',
+      copy: 'Support new ISP-branded cameras and compatible existing systems through a unified platform.'
     }
   };
 
