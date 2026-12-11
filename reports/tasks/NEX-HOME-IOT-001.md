@@ -6,9 +6,9 @@
 - Working branch: `website/iot-camera-positioning`
 - Base branch: `main`
 - Baseline commit SHA: `098b8f053be8a2c413746e532780831473f74ad1`
-- Remote synchronization: **NOT VERIFIED**. `git fetch origin main` failed because this environment could not resolve `github.com`; the checked-out `HEAD` and local `origin/main` both point to the baseline SHA above.
+- Remote synchronization: `git fetch origin main` initially failed because DNS could not resolve GitHub. Before PR creation, `git ls-remote origin refs/heads/main` returned `098b8f053be8a2c413746e532780831473f74ad1`, matching the checked-out `HEAD` and local `origin/main`; the remote baseline was therefore verified unchanged.
 - Implementation commit SHA: `9a44dd8455650bf9be3158a1e70cde0cb4c753eb`
-- Pull request: not created; GitHub was unreachable during this task.
+- Pull request: https://github.com/rupesh007/NexSutra_Home/pull/1 (open; not merged)
 
 ## Implementation summary
 
@@ -46,7 +46,7 @@ Pre-existing working-tree changes to `.DS_Store` and the infographic assets were
 | HOME-AC-11 | PASS | Existing logo, tagline, colors, typography and visual system retained. |
 | HOME-AC-12 | PASS | No frameworks, runtime dependencies, backend services or infrastructure added. |
 | HOME-AC-13 | PASS | README describes IoT positioning, camera offerings, compatibility limits and maturity. |
-| HOME-AC-14 | NOT VERIFIED | Commit can be created locally; push and pull request remain blocked by unavailable GitHub network access. |
+| HOME-AC-14 | PASS | Implementation and report are committed on the dedicated branch, pushed to GitHub, and PR #1 targets `main`; it remains unmerged. |
 
 ## Verification evidence
 
@@ -56,7 +56,7 @@ Pre-existing working-tree changes to `.DS_Store` and the infographic assets were
 - Node selector harness — all three deployment options updated panel text and `aria-selected`; ArrowRight moved focus and selected the next option.
 - Content search across website source and README — no remaining obsolete ISP network management products or technology references.
 - Browser screenshots and viewport rendering — **NOT VERIFIED**; neither a browser executable nor Playwright/Selenium was available.
-- Remote baseline freshness, branch push and pull request — **NOT VERIFIED**; DNS lookup for GitHub failed during fetch.
+- Remote baseline freshness — verified with live `git ls-remote` (matches baseline SHA). Branch push succeeded and PR #1 was created targeting `main`.
 
 ## Product positioning assumptions and limitations
 
@@ -65,4 +65,4 @@ Pre-existing working-tree changes to `.DS_Store` and the infographic assets were
 - The prior website described local lab demonstrations of signaling, control, media integration and virtual camera simulation. This report retains that maturity statement as evidence from the existing site; it does not assert production readiness.
 - The TechMind pilot collaboration reference is retained without expanding its claims.
 - Contact remains the existing non-functional placeholder.
-- Final implementation commit SHA: `9a44dd8455650bf9be3158a1e70cde0cb4c753eb`. Pull request URL: unavailable; GitHub push/PR could not be completed while the remote was unreachable.
+- Final implementation commit SHA: `9a44dd8455650bf9be3158a1e70cde0cb4c753eb`. Pull request: https://github.com/rupesh007/NexSutra_Home/pull/1 (open, not merged).
